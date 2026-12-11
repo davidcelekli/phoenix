@@ -1,5 +1,21 @@
 # Changelog
 
+## [5.0.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-evals-v4.0.0...arize-phoenix-evals-v5.0.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* online project evals ([#13989](https://github.com/Arize-ai/phoenix/issues/13989))
+
+### Features
+
+* online project evals ([#13989](https://github.com/Arize-ai/phoenix/issues/13989)) ([20e9aec](https://github.com/Arize-ai/phoenix/commit/20e9aecb140b6fbd03c726e6112b03f2e7d409e1))
+
+
+### Documentation
+
+* **evals:** explain multi-criteria classification ([#18570](https://github.com/Arize-ai/phoenix/issues/18570)) ([d7572e7](https://github.com/Arize-ai/phoenix/commit/d7572e7ce81adb4e5fa642130a9c83b4bfc08bb3))
+
 ## [4.0.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-evals-v3.10.0...arize-phoenix-evals-v4.0.0) (2026-12-09)
 
 
